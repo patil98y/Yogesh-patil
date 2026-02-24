@@ -11,4 +11,4 @@ Hi, I'm Yogesh 👋
 📌 Current Projects:
 - AI Pollution Tracker
 - Smart Weather App
-- Price Comparison Platform
+- Price Comparison Platform 
